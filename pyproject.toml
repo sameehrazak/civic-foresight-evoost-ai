@@ -1,0 +1,27 @@
+[project]
+name = "civic-foresight"
+version = "0.1.0"
+description = "Detect community service gaps and prescribe interventions — Abu Dhabi AI PropTech Challenge"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "streamlit>=1.38",
+    "pydantic>=2.0",
+    "httpx>=0.27",
+    "plotly>=5.24",
+    "pydeck>=0.9",
+    "folium>=0.18",
+    "streamlit-folium>=0.22",
+]
+
+[project.optional-dependencies]
+llm = [
+    "openai>=1.50",
+    "anthropic>=0.40",
+]
+
+[tool.uv]
+dev-dependencies = []
